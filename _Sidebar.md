@@ -1,6 +1,5 @@
 * [Home](./)
 * API Routes
   * [/api/](./[API]-Base-Route)
-  * /api/mod/:modname/:modversion
-  * /api/modpack/:slug/:build
-  * /api/verify/:key
+  * [/api/mod/:modname/:modversion](./[API]-Mod-Route)
+  * [/api/modpack/:slug/:build](./[API]-Modpack-Route)
