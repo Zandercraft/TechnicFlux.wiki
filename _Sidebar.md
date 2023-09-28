@@ -1,3 +1,4 @@
+# Pages
 * [Home](./)
 * API Routes
   * [/api/](./[API]-Base-Route)
